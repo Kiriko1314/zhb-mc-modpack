@@ -1,0 +1,1741 @@
+{
+ "summary": {
+  "jars": 157,
+  "unique_mod_ids": 157,
+  "duplicate_id_groups": 0,
+  "fabric_only_ignored_by_forge": [],
+  "total_bytes": 901230360
+ },
+ "mods": [
+  {
+   "file": "ATi Structures V1.4.3 (1.20+).jar",
+   "size": 3195854,
+   "modIds": [
+    "atistructures"
+   ],
+   "displayName": "Structory",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "ApothicAttributes-1.20.1-1.3.7.jar",
+   "size": 227511,
+   "modIds": [
+    "attributeslib"
+   ],
+   "displayName": "Apothic Attributes",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "Arda's Sculks 1.4.3.5 [FORGE] [1.20.1].jar",
+   "size": 13564230,
+   "modIds": [
+    "sculks_of_arda"
+   ],
+   "displayName": "Arda's Sculks",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "Bookshelf-Forge-1.20.1-20.2.15.jar",
+   "size": 343925,
+   "modIds": [
+    "bookshelf"
+   ],
+   "displayName": "Bookshelf",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "CerbonsAPI-Forge-1.20.1-1.1.0.jar",
+   "size": 241148,
+   "modIds": [
+    "cerbons_api"
+   ],
+   "displayName": "Cerbons API",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "CreativeCore_FORGE_v2.12.38_mc1.20.1.jar",
+   "size": 1144069,
+   "modIds": [
+    "creativecore"
+   ],
+   "displayName": "CreativeCore",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "NekosEnchantedBooks-1.19.3-2.0.3.jar",
+   "size": 418925,
+   "modIds": [
+    "nebs"
+   ],
+   "displayName": "Neko's Enchanted Books",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "Placebo-1.20.1-8.6.3.jar",
+   "size": 282474,
+   "modIds": [
+    "placebo"
+   ],
+   "displayName": "Placebo",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "PuzzlesLib-v8.1.33-1.20.1-Forge.jar",
+   "size": 1342987,
+   "modIds": [
+    "puzzleslib"
+   ],
+   "displayName": "Puzzles Lib",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "Searchables-forge-1.20.1-1.0.3.jar",
+   "size": 77732,
+   "modIds": [
+    "searchables"
+   ],
+   "displayName": "Searchables",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "Terralith_1.20.x_v2.5.4.jar",
+   "size": 3156901,
+   "modIds": [
+    "terralith"
+   ],
+   "displayName": "Terralith",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "TonsOfEnchants-1.20.1-1.0.jar",
+   "size": 132246,
+   "modIds": [
+    "tonsofenchants"
+   ],
+   "displayName": "Tons Of Enchants",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "Upcycle-1.20.x-(v.1.1.0).jar",
+   "size": 51521,
+   "modIds": [
+    "upcycle"
+   ],
+   "displayName": "Upcycle",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "YungsApi-1.20-Forge-4.0.6.jar",
+   "size": 370524,
+   "modIds": [
+    "yungsapi"
+   ],
+   "displayName": "YUNG's API",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[Alex 的生物] alexsmobs-1.22.9.jar",
+   "size": 26350793,
+   "modIds": [
+    "alexsmobs"
+   ],
+   "displayName": "Alex's Mobs",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[FPS减速器] FpsReducer2-forge-1.20-2.5.jar",
+   "size": 125347,
+   "modIds": [
+    "fpsreducer"
+   ],
+   "displayName": "FPS Reducer",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[Fantasy的家具] fantasyfurniture-1.20.1-9.0.0.jar",
+   "size": 3202951,
+   "modIds": [
+    "fantasyfurniture"
+   ],
+   "displayName": "Fantasy's Furniture",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[JEI物品管理器] jei-1.20.1-forge-15.20.0.130.jar",
+   "size": 1409705,
+   "modIds": [
+    "jei"
+   ],
+   "displayName": "Just Enough Items",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[WI变焦] WI-Zoom-1.5-MC1.20.1-Forge.jar",
+   "size": 141897,
+   "modIds": [
+    "wi_zoom"
+   ],
+   "displayName": "WI Zoom",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[Xaero的世界地图] xaeroworldmap-forge-1.20.1-1.46.0.jar",
+   "size": 1425022,
+   "modIds": [
+    "xaeroworldmap"
+   ],
+   "displayName": "Xaero's World Map",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[Xaero的小地图] xaerominimap-forge-1.20.1-26.5.0.jar",
+   "size": 2195399,
+   "modIds": [
+    "xaerominimap"
+   ],
+   "displayName": "Xaero's Minimap",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[forge]ctov-3.4.14.jar",
+   "size": 6772753,
+   "modIds": [
+    "ctov"
+   ],
+   "displayName": "ChoiceTheorem's Overhauled Village",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[一键背包整理Next] InventoryProfilesNext-forge-1.20-1.10.20.jar",
+   "size": 1457354,
+   "modIds": [
+    "inventoryprofilesnext"
+   ],
+   "displayName": "Inventory Profiles Next",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[传送石碑／指路石] waystones-forge-1.20.1-14.1.20.jar",
+   "size": 533738,
+   "modIds": [
+    "waystones"
+   ],
+   "displayName": "Waystones",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[冰火传说] iceandfire-2.1.13-1.20.1-beta-5.jar",
+   "size": 21854126,
+   "modIds": [
+    "iceandfire"
+   ],
+   "displayName": "Ice and Fire",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[地图册] map_atlases-1.20-6.0.20.jar",
+   "size": 746226,
+   "modIds": [
+    "map_atlases"
+   ],
+   "displayName": "Map Atlases",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[地牢浮现之时] DungeonsArise-1.20.x-2.1.58-release.jar",
+   "size": 8762342,
+   "modIds": [
+    "dungeons_arise"
+   ],
+   "displayName": "When Dungeons Arise",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[实体渲染机制优化] entityculling-forge-1.10.2-mc1.20.1.jar",
+   "size": 1587585,
+   "modIds": [
+    "entityculling"
+   ],
+   "displayName": "EntityCulling",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[寂静宝石] silents-gems-1.20.1-4.7.0.jar",
+   "size": 999005,
+   "modIds": [
+    "silentgems"
+   ],
+   "displayName": "Silent's Gems: Base",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[旅人标题] TravelersTitles-1.20-Forge-4.0.2.jar",
+   "size": 228191,
+   "modIds": [
+    "travelerstitles"
+   ],
+   "displayName": "Traveler's Titles",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[暮色森林] twilightforest-1.20.1-4.3.2508-universal.jar",
+   "size": 23332091,
+   "modIds": [
+    "twilightforest"
+   ],
+   "displayName": "The Twilight Forest",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[更多熔炉] ironfurnaces-1.20.1-4.1.8.jar",
+   "size": 612921,
+   "modIds": [
+    "ironfurnaces"
+   ],
+   "displayName": "Iron Furnaces",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[更多箱子] ironchest-1.20.1-14.4.4.jar",
+   "size": 311290,
+   "modIds": [
+    "ironchest"
+   ],
+   "displayName": "Iron Chests",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[更好的末地城] betterendcities-1.0.0-1.20.1.jar",
+   "size": 81018,
+   "modIds": [
+    "betterendcities"
+   ],
+   "displayName": "Better End Cities Vanilla",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[更好的村庄] bettervillage-forge-1.20.1-3.3.1-all.jar",
+   "size": 2612506,
+   "modIds": [
+    "bettervillage"
+   ],
+   "displayName": "Better village",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[更好的树叶重制版] betterfoliage-5.0.2.jar",
+   "size": 396130,
+   "modIds": [
+    "betterfoliage"
+   ],
+   "displayName": "Better Foliage",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[树叶快速腐烂] FastLeafDecay-32.jar",
+   "size": 9835,
+   "modIds": [
+    "fastleafdecay"
+   ],
+   "displayName": "Fast Leaf Decay",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[沉浸式盔甲] immersive_armors-1.7.2+1.20.1-forge.jar",
+   "size": 1264260,
+   "modIds": [
+    "immersive_armors"
+   ],
+   "displayName": "Immersive Armors",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[泰拉饰品] TerraCurio-0.1.13-all.jar",
+   "size": 1248453,
+   "modIds": [
+    "confluence"
+   ],
+   "displayName": "Terra Curio",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[清除GPU缓存] cleargpucache-1.20.1-1.0.1.jar",
+   "size": 5514,
+   "modIds": [
+    "cleargpucache"
+   ],
+   "displayName": "Clear GPU Cache",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[潘马斯农场2] pamhc2crops-1.20-1.0.3.jar",
+   "size": 1050402,
+   "modIds": [
+    "pamhc2crops"
+   ],
+   "displayName": "Pam's HarvestCraft 2 - Crops",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[潘马斯农场2] pamhc2foodcore-1.20.4-1.0.5.jar",
+   "size": 911489,
+   "modIds": [
+    "pamhc2foodcore"
+   ],
+   "displayName": "Pam's HarvestCraft 2 - Food Core",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[潘马斯农场2] pamhc2foodextended-1.20.4-1.0.1.jar",
+   "size": 2062882,
+   "modIds": [
+    "pamhc2foodextended"
+   ],
+   "displayName": "Pam's HarvestCraft 2 - Food Extended",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[潘马斯农场2] pamhc2trees-1.20-1.0.2.jar",
+   "size": 777303,
+   "modIds": [
+    "pamhc2trees"
+   ],
+   "displayName": "Pam's HarvestCraft 2 - Trees",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[火花] spark-1.10.53-forge.jar",
+   "size": 3114590,
+   "modIds": [
+    "spark"
+   ],
+   "displayName": "spark",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[物品物理掉落] ItemPhysic_FORGE_v1.8.13_mc1.20.1.jar",
+   "size": 55792,
+   "modIds": [
+    "itemphysic"
+   ],
+   "displayName": "ItemPhysic",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[玉 🔍] Jade-1.20.1-Forge-11.13.2.jar",
+   "size": 552486,
+   "modIds": [
+    "jade"
+   ],
+   "displayName": "Jade",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[现代化修复] modernfix-forge-5.27.83+mc1.20.1.jar",
+   "size": 1003230,
+   "modIds": [
+    "modernfix"
+   ],
+   "displayName": "ModernFix",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[经验之书] xptome-1.20.1-2.2.1.jar",
+   "size": 22972,
+   "modIds": [
+    "xpbook"
+   ],
+   "displayName": "XP Tome",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[经验机制改革] Clumps-forge-1.20.1-12.0.0.4.jar",
+   "size": 20299,
+   "modIds": [
+    "clumps"
+   ],
+   "displayName": "Clumps",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[苹果皮] appleskin-forge-mc1.20.1-2.5.1.jar",
+   "size": 47428,
+   "modIds": [
+    "appleskin"
+   ],
+   "displayName": "AppleSkin",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[输入法冲突修复] IMBlocker-5.5.4-forge+1.17-1.20.4.jar",
+   "size": 203201,
+   "modIds": [
+    "imblocker"
+   ],
+   "displayName": "IMBlocker",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[通用拼音搜索] jecharacters-1.20.1-forge-4.6.4.jar",
+   "size": 267969,
+   "modIds": [
+    "jecharacters"
+   ],
+   "displayName": "Just Enough Characters",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[通用模组汉化器] zz-Universal_Mod_Localizer_2.0.1.jar",
+   "size": 995992,
+   "modIds": [
+    "uml"
+   ],
+   "displayName": "Universal Mod Localizer",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[铁氧体磁芯] ferritecore-6.0.1-forge.jar",
+   "size": 123034,
+   "modIds": [
+    "ferritecore"
+   ],
+   "displayName": "Ferrite Core",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "[附魔描述] EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar",
+   "size": 66883,
+   "modIds": [
+    "enchdesc"
+   ],
+   "displayName": "EnchantmentDescriptions",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "aaa_particles-forge-1.20.1-2.2.0.jar",
+   "size": 5250995,
+   "modIds": [
+    "aaa_particles"
+   ],
+   "displayName": "AAA Particles",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "abridged-2.0.0-forge-1.20.1.jar",
+   "size": 120848,
+   "modIds": [
+    "abridged"
+   ],
+   "displayName": "Abridged",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "architectury-9.2.14-forge.jar",
+   "size": 580602,
+   "modIds": [
+    "architectury"
+   ],
+   "displayName": "Architectury",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "azurelib-neo-1.20.1-3.1.10.jar",
+   "size": 1060145,
+   "modIds": [
+    "azurelib"
+   ],
+   "displayName": "AzureLib",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "balm-forge-1.20.1-7.3.38-all.jar",
+   "size": 591397,
+   "modIds": [
+    "balm"
+   ],
+   "displayName": "Balm",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "bettergamemode-1.4.0.jar",
+   "size": 66233,
+   "modIds": [
+    "bettergamemode"
+   ],
+   "displayName": "Better Gamemode",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "betterworldloading20-1.0.jar",
+   "size": 12848,
+   "modIds": [
+    "betterworldloading20"
+   ],
+   "displayName": "Better World Loading",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "caelus-forge-3.2.0+1.20.1.jar",
+   "size": 40125,
+   "modIds": [
+    "caelus"
+   ],
+   "displayName": "Caelus API",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "cinematiczoom-1.0.0k.jar",
+   "size": 12450,
+   "modIds": [
+    "cinematiczoom"
+   ],
+   "displayName": "Cinematic Zoom",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "citadel-2.6.3-1.20.1.jar",
+   "size": 3185275,
+   "modIds": [
+    "citadel"
+   ],
+   "displayName": "Citadel",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "cloth-config-11.1.136-forge.jar",
+   "size": 1181413,
+   "modIds": [
+    "cloth_config"
+   ],
+   "displayName": "Cloth Config v10 API",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "cupboard-1.20.1-3.7.jar",
+   "size": 31643,
+   "modIds": [
+    "cupboard"
+   ],
+   "displayName": "Cupboard utilities",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "curios-forge-5.14.1+1.20.1.jar",
+   "size": 398066,
+   "modIds": [
+    "curios"
+   ],
+   "displayName": "Curios API",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "disenchanting_table-merged-1.20.1-5.0.2.jar",
+   "size": 228329,
+   "modIds": [
+    "disenchanting_table"
+   ],
+   "displayName": "Dis-Enchanting Table",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "dynamicvillagertrades-1.3.1-forge-1.20.jar",
+   "size": 272294,
+   "modIds": [
+    "dynamicvillagertrades"
+   ],
+   "displayName": "Dynamic Villager Trades",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "embeddium-0.3.31+mc1.20.1.jar",
+   "size": 1320675,
+   "modIds": [
+    "embeddium",
+    "rubidium"
+   ],
+   "displayName": "Embeddium",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "emi-1.1.24+1.20.1+forge.jar",
+   "size": 1121750,
+   "modIds": [
+    "emi"
+   ],
+   "displayName": "EMI",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "ftb-library-forge-2001.2.13.jar",
+   "size": 780558,
+   "modIds": [
+    "ftblibrary"
+   ],
+   "displayName": "FTB Library",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "gbf-1.0.1.jar",
+   "size": 16338,
+   "modIds": [
+    "gbf"
+   ],
+   "displayName": "GeckoBetterFPS",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "geckolib-forge-1.20.1-4.8.4.jar",
+   "size": 1038209,
+   "modIds": [
+    "geckolib"
+   ],
+   "displayName": "GeckoLib 4",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "hyrule_terrors-1.20-forge-2.1.0.jar",
+   "size": 1022338,
+   "modIds": [
+    "hyrule_terrors"
+   ],
+   "displayName": "Hyrule Terrors",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "kotlinforforge-4.12.0-all.jar",
+   "size": 7442998,
+   "modIds": [],
+   "displayName": "",
+   "forgeLoadable": false,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "libIPN-forge-1.20-4.0.2.jar",
+   "size": 693301,
+   "modIds": [
+    "libipn"
+   ],
+   "displayName": "libIPN",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "libraryferret-forge-1.20.1-4.0.0.jar",
+   "size": 190536,
+   "modIds": [
+    "libraryferret"
+   ],
+   "displayName": "Library ferret",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "lionfishapi-3.0.jar",
+   "size": 101931,
+   "modIds": [
+    "lionfishapi"
+   ],
+   "displayName": "LionfishAPI",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "lithostitched-forge-1.20.1-1.4.11.jar",
+   "size": 476347,
+   "modIds": [
+    "lithostitched"
+   ],
+   "displayName": "Lithostitched",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "lootintegrations-1.20.1-4.7.jar",
+   "size": 42220,
+   "modIds": [
+    "lootintegrations"
+   ],
+   "displayName": "Lootintegrations mod",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "lootintegrations_yungs-1.4.jar",
+   "size": 5946,
+   "modIds": [
+    "lootintegrations_yungs"
+   ],
+   "displayName": "lootintegrations_yungs mod",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "lootr-forge-1.20-0.7.35.94.jar",
+   "size": 463485,
+   "modIds": [
+    "lootr"
+   ],
+   "displayName": "Lootr",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "lummobs_1.20.1-1.1.1.jar",
+   "size": 534048,
+   "modIds": [
+    "lummobs"
+   ],
+   "displayName": "lummobs!",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "midnightlib-forge-1.9.2+1.20.1.jar",
+   "size": 61987,
+   "modIds": [
+    "midnightlib"
+   ],
+   "displayName": "MidnightLib",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "mocreatures-1.20.1-1.0.0.jar",
+   "size": 22844704,
+   "modIds": [
+    "mocreatures"
+   ],
+   "displayName": "Mo' Creatures: Nostalgia Edition",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "monolib-forge-1.20.1-4.0.2.jar",
+   "size": 173874,
+   "modIds": [
+    "monolib"
+   ],
+   "displayName": "MonoLib",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "moonlight-1.20-2.16.35-forge.jar",
+   "size": 1425229,
+   "modIds": [
+    "moonlight"
+   ],
+   "displayName": "Moonlight Library",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "new_classic_battle_towers-1.0.2-forge-1.20.1.jar",
+   "size": 253729,
+   "modIds": [
+    "new_classic_battle_towers"
+   ],
+   "displayName": "New Classic Battle Towers",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "nomorectd-1.6.0.jar",
+   "size": 273874,
+   "modIds": [
+    "nomorectd"
+   ],
+   "displayName": "NoMoreCTD",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "oculus-mc1.20.1-1.8.0.jar",
+   "size": 2851119,
+   "modIds": [
+    "oculus"
+   ],
+   "displayName": "Oculus",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "piglin-conservatory-structures-1.0.jar",
+   "size": 2712857,
+   "modIds": [
+    "mr_piglin_conservatorystructures"
+   ],
+   "displayName": "Piglin Conservatory: Structures",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+   "size": 181437,
+   "modIds": [
+    "playeranimator"
+   ],
+   "displayName": "Player Animator",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "silent-lib-1.20.1-8.0.0.jar",
+   "size": 225948,
+   "modIds": [
+    "silentlib"
+   ],
+   "displayName": "Silent Lib",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "simplelifecrystal-1.2.1-1.20.1 (forge).jar",
+   "size": 142734,
+   "modIds": [
+    "simplelifecrystal"
+   ],
+   "displayName": "SimpleLifeCrystal",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "sparsestructures-forge-1.20.1-3.0.jar",
+   "size": 121055,
+   "modIds": [
+    "sparsestructures"
+   ],
+   "displayName": "SparseStructures",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "structure_gel-1.20.1-2.16.2.jar",
+   "size": 966028,
+   "modIds": [
+    "structure_gel"
+   ],
+   "displayName": "Structure Gel API",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "terramity-0.9.8-forge-1.20.1.jar",
+   "size": 27024132,
+   "modIds": [
+    "terramity"
+   ],
+   "displayName": "Terramity",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "thermal_shock-Beta 06.1-forge-1.20.1.jar",
+   "size": 89449242,
+   "modIds": [
+    "thermal_shock"
+   ],
+   "displayName": "Thermal Shock: Beta",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "timm-1.1.0-Forge-1.20.1.jar",
+   "size": 155337457,
+   "modIds": [
+    "timm"
+   ],
+   "displayName": "Timm",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "trek-B0.6.1.1.jar",
+   "size": 12258699,
+   "modIds": [
+    "mr_trek"
+   ],
+   "displayName": "Trek",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "valhelsia_core-forge-1.20.1-1.1.2.jar",
+   "size": 203313,
+   "modIds": [
+    "valhelsia_core"
+   ],
+   "displayName": "Valhelsia Core",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "valhelsia_structures-forge-1.20.1-1.1.2.jar",
+   "size": 2569623,
+   "modIds": [
+    "valhelsia_structures"
+   ],
+   "displayName": "Valhelsia Structures",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "xaeros_waystones_compatibility-1.1 - 1.20.1.jar",
+   "size": 325969,
+   "modIds": [
+    "w2w2"
+   ],
+   "displayName": "Xaero's Map - Waystones Compability",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【3D 皮肤层】skinlayers3d-forge-1.11.2-mc1.20.1.jar",
+   "size": 2168901,
+   "modIds": [
+    "skinlayers3d"
+   ],
+   "displayName": "3d-Skin-Layers",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【Alex 的洞穴】alexscaves-2.0.2.jar",
+   "size": 74871657,
+   "modIds": [
+    "alexscaves"
+   ],
+   "displayName": "Alex's Caves",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【Alex的洞穴：维度】Dimensions-of-Alex's-Caves-1.20.1-1.0.4.jar",
+   "size": 693655,
+   "modIds": [
+    "alex_caves_dimensions"
+   ],
+   "displayName": "Dimensions of Alex's Caves",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【Corail 的墓碑】tombstone-1.20.1-9.1.4.jar",
+   "size": 2565441,
+   "modIds": [
+    "tombstone"
+   ],
+   "displayName": "Corail Tombstone",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【FTB 任务】ftb-quests-forge-2001.4.22.jar",
+   "size": 1255469,
+   "modIds": [
+    "ftbquests"
+   ],
+   "displayName": "FTB Quests",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【FTB 团队】ftb-teams-forge-2001.3.2.jar",
+   "size": 252579,
+   "modIds": [
+    "ftbteams"
+   ],
+   "displayName": "FTB Teams",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【JEI药水效果】jeed-1.20-2.2.6.jar",
+   "size": 173911,
+   "modIds": [
+    "jeed"
+   ],
+   "displayName": "Just Enough Effects Descriptions",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【Mowzie的生物】mowziesmobs-1.8.2.jar",
+   "size": 36033850,
+   "modIds": [
+    "mowziesmobs"
+   ],
+   "displayName": "Mowzie's Mobs",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【YUNG 的下界要塞优化】YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+   "size": 619255,
+   "modIds": [
+    "betterfortresses"
+   ],
+   "displayName": "YUNG's Better Nether Fortresses",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【YUNG 的丛林神庙优化】YungsBetterJungleTemples-1.20-Forge-2.0.5.jar",
+   "size": 806652,
+   "modIds": [
+    "betterjungletemples"
+   ],
+   "displayName": "YUNG's Better Jungle Temples",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【YUNG 的地牢优化】YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+   "size": 792381,
+   "modIds": [
+    "betterdungeons"
+   ],
+   "displayName": "YUNG's Better Dungeons",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【YUNG 的末地岛屿优化】YungsBetterEndIsland-1.20-Forge-2.0.6.jar",
+   "size": 387111,
+   "modIds": [
+    "betterendisland"
+   ],
+   "displayName": "YUNG's Better End Island",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【YUNG 的沼泽小屋优化】YungsBetterWitchHuts-1.20-Forge-3.0.3.jar",
+   "size": 179190,
+   "modIds": [
+    "betterwitchhuts"
+   ],
+   "displayName": "YUNG's Better Witch Huts",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【YUNG 的海底神殿优化】YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar",
+   "size": 1033262,
+   "modIds": [
+    "betteroceanmonuments"
+   ],
+   "displayName": "YUNG's Better Ocean Monuments",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【YUNG 的矿井优化】YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+   "size": 492998,
+   "modIds": [
+    "bettermineshafts"
+   ],
+   "displayName": "YUNG's Better Mineshafts",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【YUNG 的要塞优化】YungsBetterStrongholds-1.20-Forge-4.0.3.jar",
+   "size": 473564,
+   "modIds": [
+    "betterstrongholds"
+   ],
+   "displayName": "YUNG's Better Strongholds",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【万用皮肤补丁】CustomSkinLoader_ForgeV2-14.28.jar",
+   "size": 153877,
+   "modIds": [
+    "customskinloader"
+   ],
+   "displayName": "CustomSkinLoader",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【传奇怪物】legendarymonsters-2.2.2 MC 1.20.1.jar",
+   "size": 44963704,
+   "modIds": [
+    "legendary_monsters"
+   ],
+   "displayName": "LegendaryMonsters",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【传奇怪物修改】Legendary Monsters Fix-1.0.3.jar",
+   "size": 45964,
+   "modIds": [
+    "pinebossfix"
+   ],
+   "displayName": "LMfix",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【免税附魔】TaxFreeLevels-1.4.25-forge-1.20.1.jar",
+   "size": 679926,
+   "modIds": [
+    "taxfreelevels"
+   ],
+   "displayName": "Tax Free Levels",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【塔罗牌】tarotcards-1.20-1.7.0.jar",
+   "size": 115132,
+   "modIds": [
+    "tarotcards"
+   ],
+   "displayName": "Tarot Cards",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【复合材料】CompositeMaterial-Forge-1.20.1-1.3.0.jar",
+   "size": 1163137,
+   "modIds": [
+    "composite_material"
+   ],
+   "displayName": "Composite Material",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【天境】aether-1.20.1-1.5.2-neoforge.jar",
+   "size": 39746319,
+   "modIds": [
+    "aether"
+   ],
+   "displayName": "The Aether",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【天境：遗失之物】lost_aether_content-1.20.1-1.2.3.jar",
+   "size": 20264145,
+   "modIds": [
+    "lost_aether_content"
+   ],
+   "displayName": "Aether: Lost Content",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【实体模型特性】entity_model_features-3.3.6-1.20.1-forge.jar",
+   "size": 817361,
+   "modIds": [
+    "entity_model_features"
+   ],
+   "displayName": "Entity Model Features",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【实体纹理特性】entity_texture_features-7.2.2-1.20.1-forge.jar",
+   "size": 977061,
+   "modIds": [
+    "entity_texture_features"
+   ],
+   "displayName": "Entity Texture Features",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【帕斯特之梦】PasterDream-forge1.20.1-beta0.4.2.jar",
+   "size": 38648042,
+   "modIds": [
+    "pasterdream"
+   ],
+   "displayName": "PasterDream",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【帕斯特之梦：配方修复与扩展】pasterdreamreciperepairandaddition-1.0.0-forge-1.20.1.jar",
+   "size": 419505,
+   "modIds": [
+    "pasterdreamreciperepairandaddition"
+   ],
+   "displayName": "Paster Dream Recipe Repair And Addition",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【帕秋莉手册】Patchouli-1.20.1-85-FORGE.jar",
+   "size": 642732,
+   "modIds": [
+    "patchouli"
+   ],
+   "displayName": "Patchouli",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【探险者指南针】ExplorersCompass-1.20.1-1.4.0-forge.jar",
+   "size": 174387,
+   "modIds": [
+    "explorerscompass"
+   ],
+   "displayName": "Explorer's Compass",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【旧梦遗物】dream_relics-1.0.3-forge+mc1.20.1.jar",
+   "size": 202411,
+   "modIds": [
+    "dream_relics"
+   ],
+   "displayName": "Dream Relics",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【时装盔甲重置版】cosmeticarmorreworked-1.20.1-v1a.jar",
+   "size": 88752,
+   "modIds": [
+    "cosmeticarmorreworked"
+   ],
+   "displayName": "CosmeticArmorReworked",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【星喵工艺】smc-1.1.7.jar",
+   "size": 10189025,
+   "modIds": [
+    "smc"
+   ],
+   "displayName": "Star Meow Craft",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【灾变】L_Enders_Cataclysm-3.31.jar",
+   "size": 73916104,
+   "modIds": [
+    "cataclysm"
+   ],
+   "displayName": "cataclysm",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【物品过滤器】item-filters-forge-2001.1.0-build.59.jar",
+   "size": 110191,
+   "modIds": [
+    "itemfilters"
+   ],
+   "displayName": "Item Filters",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【神化】Apotheosis-1.20.1-7.4.8.jar",
+   "size": 2803994,
+   "modIds": [
+    "apotheosis"
+   ],
+   "displayName": "Apotheosis",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【神秘遗物】EnigmaticLegacy-2.30.1.jar",
+   "size": 7276807,
+   "modIds": [
+    "enigmaticlegacy"
+   ],
+   "displayName": "Enigmatic Legacy",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【神秘遗物扩展】enigmaticaddons-1.2.6.jar",
+   "size": 1056383,
+   "modIds": [
+    "enigmaticaddons"
+   ],
+   "displayName": "Enigmatic Addons",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【祸乱鬼魅 [FORGE]】BOMD-Forge-1.20.1-1.1.2.jar",
+   "size": 1753623,
+   "modIds": [
+    "bosses_of_mass_destruction"
+   ],
+   "displayName": "Bosses of Mass Destruction",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【精妙核心】sophisticatedcore-1.20.1-1.5.1.2335.jar",
+   "size": 1734797,
+   "modIds": [
+    "sophisticatedcore"
+   ],
+   "displayName": "Sophisticated Core",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【精妙背包】sophisticatedbackpacks-1.20.1-3.26.3.2157.jar",
+   "size": 1208137,
+   "modIds": [
+    "sophisticatedbackpacks"
+   ],
+   "displayName": "Sophisticated Backpacks",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【精妙背包】sophisticatedbackpacks-1.20.1-3.26.3.2157.jar.bak",
+   "kind": "non-jar"
+  },
+  {
+   "file": "【背包宠物】inventorypets-1.20.1-2.2.9.jar",
+   "size": 7900759,
+   "modIds": [
+    "inventorypets"
+   ],
+   "displayName": "Inventory Pets",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【自定义局域网联机】lanserverproperties-1.11.1-forge.jar",
+   "size": 44387,
+   "modIds": [
+    "lanserverproperties"
+   ],
+   "displayName": "Lan Server Properties",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【自然罗盘／生物群系指南针】NaturesCompass-1.20.1-1.12.0-forge.jar",
+   "size": 227495,
+   "modIds": [
+    "naturescompass"
+   ],
+   "displayName": "Nature's Compass",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【试验假人】dummmmmmy-1.20-2.0.12-forge.jar",
+   "size": 839685,
+   "modIds": [
+    "dummmmmmy"
+   ],
+   "displayName": "MmmMmmMmmMmm",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【超越维度】beyonddimensions-1.20.1-forge-0.7.30.jar",
+   "size": 1619002,
+   "modIds": [
+    "beyonddimensions"
+   ],
+   "displayName": "Beyond Dimensions",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【车万女仆】touhoulittlemaid-1.5.3-forge+mc1.20.1.jar",
+   "size": 24413134,
+   "modIds": [
+    "touhou_little_maid"
+   ],
+   "displayName": "Touhou Little Maid",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【车万女仆：万法皆通】touhou_little_maid_spell-1.8.2-forge+mc1.20.1-all.jar",
+   "size": 2633332,
+   "modIds": [
+    "touhou_little_maid_spell"
+   ],
+   "displayName": "Touhou Little Maid: Spell",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【连锁破坏】ftb-ultimine-forge-2001.1.8.jar",
+   "size": 129653,
+   "modIds": [
+    "ftbultimine"
+   ],
+   "displayName": "FTB Ultimine",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【键位冲突显示】Controlling-forge-1.20.1-12.0.2.jar",
+   "size": 115280,
+   "modIds": [
+    "controlling"
+   ],
+   "displayName": "Controlling",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  },
+  {
+   "file": "【附魔灌注台】EnchantingInfuser-v8.0.3-1.20.1-Forge.jar",
+   "size": 177437,
+   "modIds": [
+    "enchantinginfuser"
+   ],
+   "displayName": "Enchanting Infuser",
+   "forgeLoadable": true,
+   "fabricOnly": false,
+   "error": null
+  }
+ ]
+}
