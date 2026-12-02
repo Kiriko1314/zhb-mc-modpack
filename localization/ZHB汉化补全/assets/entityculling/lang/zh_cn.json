@@ -1,0 +1,4 @@
+{
+ "text.entityculling.solidLeaves": "实心树叶",
+ "text.entityculling.solidLeaves.tooltip": "开启后，树叶在剔除判断时会被视作实心方块。这能提升森林地区的性能，但也会导致视觉问题。在将“透明树叶”设为关闭、或使用茂密树叶材质包时很有用。"
+}

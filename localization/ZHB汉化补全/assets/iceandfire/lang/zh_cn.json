@@ -1,0 +1,15 @@
+{
+ "block.iceandfire.deepslate_silver_ore": "深层银矿石",
+ "block.iceandfire.raw_silver_block": "粗银块",
+ "item.iceandfire.raw_silver": "粗银",
+ "entity.iceandfire.lightning_dragon_charge": "龙之闪电吐息",
+ "entity.iceandfire.amphithere_arrow": "双头飞蛇箭",
+ "bestiary_gui": "魔典图鉴",
+ "item.iceandfire.hippogryph_sword.desc_1": "每次攻击都是横扫攻击",
+ "item.iceandfire.tide_trident_inventory": "海潮三叉戟",
+ "item.iceandfire.dragon_debug_stick": "龙调试棒",
+ "item.iceandfire.dragon_debug_stick.desc_0": "仅供开发者使用……",
+ "item.iceandfire.dread_shard": "悚怖碎片",
+ "item.iceandfire.cannoli.desc": "“你可能会遇到巨龙或恶棍”",
+ "lectern.nopages": "没有可添加的新知识。"
+}

@@ -1,0 +1,12 @@
+{
+ "notice.qna": "你对《大灾变》中的伊格尼斯毛绒玩偶感兴趣吗？",
+ "notice.yes": "感兴趣",
+ "notice.link.check": "链接检查",
+ "notice.click": "前往 MakeShip 商城",
+ "notice.no.more": "不再显示提示",
+ "notice.open.browser": "前往 MakeShip 商城",
+ "notice.no.more.text": "提示已禁用。注意：可在配置中重新启用。",
+ "effect.cataclysm.lightning_hex": "雷电诅咒",
+ "effect.cataclysm.over_gravity": "超重力",
+ "effect.cataclysm.dragon_wound": "龙之创伤"
+}

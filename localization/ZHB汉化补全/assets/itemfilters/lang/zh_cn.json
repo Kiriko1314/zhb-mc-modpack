@@ -1,0 +1,10 @@
+{
+ "itemfilters.help_text.damage": "物品耐久损耗\n▶ 也可包含关系运算符，例如 \"<10\" 或 \">=5\"\n 并可用百分比表示，例如 \">50%\"",
+ "itemfilters.help_text.filter": "过滤器（右键以清空）",
+ "itemfilters.help_text.max_count": "最大堆叠数\n▶ 也可包含关系运算符，例如 \"<64\" 或 \">=16\"",
+ "itemfilters.help_text.nbt": "NBT 字符串\n▶ 例如 { text:\"hello\", value: 1, active: true }",
+ "itemfilters.help_text.regex": "正则表达式\n 与物品 ID 进行匹配\n▶ 例如 \"^minecraft:\" 匹配所有原版物品",
+ "itemfilters.help_text.variants": "Tab、滚轮、方向键上/下：调整高亮\n回车：选中高亮项",
+ "itemfilters.help_text.weak_nbt": "弱 NBT 字符串\n▶ 例如 { text:\"hello\", value: 1, active: true }\n▶ 仅检查所给出的 NBT 字段（物品中的其他字段会被忽略）",
+ "itemfilters.variants": "变体 [%d]"
+}

@@ -1,0 +1,8 @@
+{
+ "config.jade.display_entities_extra_msg": "实体",
+ "config.jade.boss_bar_overlap_hide_tooltip": "隐藏提示框",
+ "config.jade.animation_extra_msg": "淡入淡出",
+ "config.jade.plugin_jade.coordinates_extra_msg": "位置",
+ "config.jade.plugin_minecraft.harvest_tool.creative": "在创造模式中显示",
+ "config.jade.plugin_minecraft.harvest_tool.creative_desc": "在创造或旁观模式下也显示采集信息"
+}

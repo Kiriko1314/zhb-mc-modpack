@@ -1,0 +1,17 @@
+{
+ "entity_model_features.config.allowed_cem": "允许的模型",
+ "entity_model_features.config.allowed_cem.all": "全部",
+ "entity_model_features.config.allowed_cem.known_only": "仅已知（多为原版 / OptiFine）",
+ "entity_model_features.config.allowed_cem.tooltip": "决定 EMF 会尝试与哪些模型交互。注意：这并不完美，有些模组只是使用原版的命名空间 ID，EMF 对此几乎无能为力。",
+ "entity_model_features.config.allowed_cem.unknown_only": "仅未知（多为模组）",
+ "entity_model_features.config.armor_hack": "盔甲复制自定义动画",
+ "entity_model_features.config.armor_hack.tooltip": "在 1.21.9+ 中，盔甲不再自然地复制基础模型的自定义动画，本选项可恢复这一旧行为。",
+ "entity_model_features.config.asmmaths": "已编译的动画数学",
+ "entity_model_features.config.asmmaths.tooltip": "你几乎总是希望保持开启。\n禁用后，动画系统会退回计算开销更大的表达式树，这在调试时可能更有用。",
+ "entity_model_features.config.asmmaths.logASM": "会产生大量刷屏日志，除非开发者要求你提供带此选项的日志，否则你大概不需要它。",
+ "entity_model_features.config.export_rotations": "导出旋转值",
+ "entity_model_features.config.export_rotations.tooltip": "导出的 jem 模型不应包含旋转值，因为它们会从原版部件继承这些值\n 不过某些模型编辑器可能希望包含这些值\n 本选项会将它们写入导出的 jem 文件",
+ "entity_model_features.config.logASM": "记录已编译数学表达式的状态",
+ "entity_model_features.config.sulfur_cube_block": "硫磺方块默认动画",
+ "entity_model_features.config.sulfur_cube_block.tooltip": "会自动让硫磺方块的内部方块默认播放动画，这等效于在模型的 “cube” 部件上添加一个偏移为 0,0,0 的 “sulfur_cube_block” 附加部件。"
+}

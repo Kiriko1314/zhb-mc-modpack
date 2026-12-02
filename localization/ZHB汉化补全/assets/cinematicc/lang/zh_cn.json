@@ -1,0 +1,22 @@
+{
+ "category.cinematiczoom.cinematic_controls": "电影变焦控制",
+ "cinematiczoom.config.animationDurationMs": "动画时长（毫秒）",
+ "cinematiczoom.config.animationDurationMs.tooltip": "变焦与电影黑边淡入淡出动画的时长（毫秒）。",
+ "cinematiczoom.config.enableZoomSounds": "启用变焦音效",
+ "cinematiczoom.config.enableZoomSounds.tooltip": "启用变焦音效（启动/关闭）。禁用后，变焦时将不会播放任何声音。",
+ "cinematiczoom.config.firstPersonDefaultZoom": "第一人称默认变焦",
+ "cinematiczoom.config.firstPersonDefaultZoom.tooltip": "第一人称视角的默认变焦倍率。现已无限制。",
+ "cinematiczoom.config.maxZoomFactor": "最大变焦倍率",
+ "cinematiczoom.config.maxZoomFactor.tooltip": "可达到的最大变焦倍率（即最小变焦程度）。现已无限制。",
+ "cinematiczoom.config.minZoomFactor": "最小变焦倍率",
+ "cinematiczoom.config.minZoomFactor.tooltip": "可达到的最小变焦倍率（即最大变焦程度）。现已无限制。",
+ "cinematiczoom.config.smoothZoomSpeed": "平滑变焦速度",
+ "cinematiczoom.config.smoothZoomSpeed.tooltip": "使用鼠标滚轮时的变焦平滑速度（0.001 = 极慢，1.0 = 立即）。",
+ "cinematiczoom.config.thirdPersonDefaultZoom": "第三人称默认变焦",
+ "cinematiczoom.config.thirdPersonDefaultZoom.tooltip": "第三人称视角的默认变焦倍率。现已无限制。",
+ "cinematiczoom.config.zoomStep": "变焦步进",
+ "cinematiczoom.config.zoomStep.tooltip": "鼠标滚轮每滚动“一格”时变焦倍率的变化幅度。",
+ "cinematiczoom.subtitle.spyglass_stop": "变焦：关闭",
+ "cinematiczoom.subtitle.spyglass_use": "变焦：启动",
+ "key.cinematiczoom.cinematic_zoom": "电影变焦"
+}

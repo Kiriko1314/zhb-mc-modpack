@@ -1,0 +1,15 @@
+{
+ "cmd.help": "TIMM 指令列表：",
+ "cmd.help.cfg": "打开本模组设置",
+ "cmd.help.nowPlaying": "显示当前播放的乐曲",
+ "cmd.help.skip": "跳过当前乐曲 / 播放下一首",
+ "cmd.help.stop": "停止当前播放",
+ "cmd.nowPlaying.none": "当前没有播放任何乐曲",
+ "cmd.stop": "已停止播放乐曲",
+ "cmd.stop.none": "没有正在播放的乐曲",
+ "text.autoconfig.timm.title": "沉浸式音乐模组 - 配置",
+ "text.autoconfig.timm.option.general.minDelay": "乐曲间最短间隔",
+ "text.autoconfig.timm.option.general.maxDelay": "乐曲间最长间隔",
+ "text.autoconfig.timm.option.general.printOnSkip": "跳过时显示乐曲信息",
+ "text.autoconfig.timm.option.general.structureFadeOut": "切换乐曲时淡出"
+}

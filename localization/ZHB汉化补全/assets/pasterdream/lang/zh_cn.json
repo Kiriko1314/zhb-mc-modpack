@@ -1,0 +1,14 @@
+{
+ "entity.pasterdream.friendly_ghost": "怨魂",
+ "gamerule.shadowInvade.description": "暗影怪物入侵世界",
+ "gamerule.shadowInvade": "暗影入侵",
+ "item.pasterdream.fury_spell_entity_spawn_egg": "狂暴法术实体刷怪蛋",
+ "key.pasterdream.cloak_activate": "激活衣装",
+ "effect.pasterdream.machine_wing_effect": "机械光翼",
+ "entity.pasterdream.fury_spell_entity": "狂暴法术实体",
+ "block.pasterdream.dream_train_structure": "梦境列车结构",
+ "effect.pasterdream.cloudmist_buff": "云雾",
+ "item.pasterdream.shadow_vortex_item": "暗影旋涡",
+ "effect.pasterdream.fury_spell_buff": "狂暴法术",
+ "attribute.pasterdream.total_healing": "总治疗量"
+}

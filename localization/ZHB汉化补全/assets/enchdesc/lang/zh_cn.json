@@ -1,0 +1,6 @@
+{
+ "enchantment.endlessbiomes.shared_pain.desc": "击杀生物时，溢出的伤害会波及附近的生物。",
+ "enchantment.galosphere.enfeeble.desc": "对被盐缚石板柱击中的实体施加缓慢效果。",
+ "enchantment.galosphere.rupture.desc": "盐缚石板的柱被击碎时，会将其碎裂为盐晶弹射物。",
+ "enchantment.galosphere.sustain.desc": "延长盐缚石板柱的持续时间。"
+}

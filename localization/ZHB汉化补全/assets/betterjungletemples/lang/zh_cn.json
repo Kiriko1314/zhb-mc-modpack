@@ -1,0 +1,13 @@
+{
+ "Use /locate structure betterjungletemples:jungle_temple instead!": "请改用 /locate structure betterjungletemples:jungle_temple！",
+ "text.autoconfig.betterjungletemples-fabric-1_20.title": "YUNG的更好丛林神庙",
+ "text.autoconfig.betterjungletemples-fabric-1_20.option.betterJungleTemples": "YUNG的更好丛林神庙",
+ "text.autoconfig.betterjungletemples-fabric-1_20.option.betterJungleTemples.general": "通用设置",
+ "text.autoconfig.betterjungletemples-fabric-1_20.option.betterJungleTemples.general.@Tooltip": "通用设置。",
+ "text.autoconfig.betterjungletemples-fabric-1_20.option.betterJungleTemples.compat": "模组兼容性",
+ "text.autoconfig.betterjungletemples-fabric-1_20.option.betterJungleTemples.compat.@Tooltip": "模组兼容性设置",
+ "text.autoconfig.betterjungletemples-fabric-1_20.option.betterJungleTemples.general.disableVanillaJungleTemples": "禁用原版丛林神庙",
+ "text.autoconfig.betterjungletemples-fabric-1_20.option.betterJungleTemples.general.disableVanillaJungleTemples.@Tooltip": "是否禁用原版的丛林神庙。",
+ "text.autoconfig.betterjungletemples-fabric-1_20.option.betterJungleTemples.compat.pickYourPoisonEnabled": "启用「Pick Your Poison」兼容",
+ "text.autoconfig.betterjungletemples-fabric-1_20.option.betterJungleTemples.compat.pickYourPoisonEnabled.@Tooltip": "是否在改良后的丛林神庙中生成 PYP 的毒镖。"
+}
