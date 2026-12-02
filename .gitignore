@@ -1,0 +1,16 @@
+# 生成物不该出现在这里
+__pycache__/
+*.pyc
+.DS_Store
+
+# 任何 mod 本体 / 世界 / 账号信息一律禁止入库
+*.jar
+*.zip
+saves/
+xaero/
+CustomSkinLoader/
+usercache.json
+usernamecache.json
+screenshots/
+work/langgap/
+work/trans/
