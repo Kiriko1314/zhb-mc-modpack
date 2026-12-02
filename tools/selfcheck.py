@@ -34,6 +34,10 @@ BANNED_FILES = [
 SKIP_DIRS = {".git", "__pycache__", "node_modules"}
 # 本文件自带上面那些正则的字面量，扫自己必然报警，属于已知例外
 SELF = os.path.relpath(os.path.abspath(__file__), ROOT).replace("\\", "/")
+# 两个「自指文件」：本脚本与输出目标 repo-metrics.json。它们进不进计数取决于
+# 「谁在跑、跑过几次」（构建时 metrics 还没写出来；clone 后再跑就又算上了自己），
+# 所以统一排除，repo_files 才是与运行时机无关的恒定口径；含自指的总数见 repo_files_total。
+METRICS = "manifest/repo-metrics.json"
 
 
 def iter_files():
@@ -51,7 +55,7 @@ def main():
     total = 0
     for p in iter_files():
         rel = os.path.relpath(p, ROOT).replace("\\", "/")
-        if rel == SELF:
+        if rel == SELF or rel == METRICS:
             continue
         n_all += 1
         sz = os.path.getsize(p)
@@ -118,16 +122,22 @@ def main():
 
     cf = os.path.join(ROOT, "config")
     if os.path.isdir(cf):
-        metrics["config_files"] = len([f for f in os.listdir(cf) if os.path.isfile(os.path.join(cf, f))])
+        # 递归数子目录（fpsreducer 在 config/fpsreducer/ 下），并排除说明文档：
+        # 「配置文件数」的口径是「我确实改过的配置」，README.md 不是配置
+        n_cfg = 0
+        for dp_, dn_, fn_ in os.walk(cf):
+            n_cfg += len([f for f in fn_ if not f.lower().endswith(".md")])
+        metrics["config_files"] = n_cfg
 
     mj = os.path.join(ROOT, "manifest", "mods.json")
     if os.path.isfile(mj):
         d = json.load(open(mj, encoding="utf-8"))
         metrics["mods"] = d.get("summary", {})
 
-    metrics["repo_files"] = n_all
+    metrics["repo_files"] = n_all  # 恒定口径：不含 SELF 与 METRICS 两个自指文件，构建时/clone 后跑结果一致
     metrics["repo_bytes"] = total
     metrics["repo_text_files"] = n_text
+    metrics["repo_files_total"] = n_all + 2  # README「本仓库 160 个文件」对账用这个字段
 
     print("=== A. 红线（期望全部 0）===")
     bad = 0

@@ -22,7 +22,7 @@
 | ↳ 只上传变更清单 | **279 个文件 / 1,716 条操作 / 47 段整钉数组** | `manifest/datapack-changes.json` |
 | 我改过的配置文件 | 10 个（从 845 个自动生成文件里挑出来的） | `config/README.md` |
 | 置空的快捷键 | 48 个 | `config/options.txt` |
-| 本仓库 | 160 个文件 / 约 1.0 MB | `python tools/selfcheck.py` |
+| 本仓库 | 160 个文件 / 约 1.0 MB | `python tools/selfcheck.py` 的 `repo_files_total`（恒含两个自指文件：自检脚本与本指标文件；`repo_files`=158 是排除它们后的稳定口径，clone 后重跑不会漂移） |
 
 **故意不算进来的**：157 个 mod jar（859.5 MB，别人写的）、`mods/` 首次运行生成的 845 个 config（我没动的默认值）、
 世界存档、地图坐标、皮肤与账号缓存。后者里确实有我的游戏名和 UUID，所以连目录都没进镜像。
@@ -186,7 +186,8 @@ zhb-mc-modpack/
   `manifest/` 只有文件名、modId、体积这类元数据。各 mod 版权归其作者。
 - 汉化范围严格限定为「模组语言整合包与模组自带 zh_cn 都没覆盖的键」。
   我依赖的社区资源包是 [CFPAOrg/Minecraft-Mod-Language-Package](https://github.com/CFPAOrg/Minecraft-Mod-Language-Package)
-  （以「Converted」格式的资源包分发，采用 **CC BY-NC-SA 4.0** 许可），绝大部分译文来自他们，特此致谢并按其条款署名。
+  （以「Converted」格式的资源包分发，采用 **CC BY-NC-SA 4.0** 许可）。**玩家按第四节装好社区包后，
+  在游戏里看到的绝大部分中文译文出自他们**，特此致谢并按其条款署名；而本仓库这个补全包只收录他们没覆盖的键，
   实测我的包与其重叠 24 个键、**无一条译文相同**，所以本仓库不构成对该社区包的再分发；
   需要完整汉化请直接使用社区包。
 - `datapacks/` 与 `config/` 是围绕模组数值做的覆盖，其中引用的物品 ID / 路径标识归属各模组作者；

@@ -42,6 +42,7 @@
   "total_bytes": 901230360
  },
  "repo_files": 158,
- "repo_bytes": 1038224,
- "repo_text_files": 155
+ "repo_bytes": 1038527,
+ "repo_text_files": 155,
+ "repo_files_total": 160
 }
