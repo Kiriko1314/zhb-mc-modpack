@@ -1,0 +1,105 @@
+#ZHB Dream Relics loot boost — all drop chances approximately doubled
+
+AstralNecklaceChance = 0.03
+AstralNecklaceMinCount = 1
+AstralNecklaceMaxCount = 1
+
+DreamTotemChance = 0.03
+DreamTotemMinCount = 1
+DreamTotemMaxCount = 1
+
+OceanCurrentBlessingChance = 0.03
+OceanCurrentBlessingMinCount = 1
+OceanCurrentBlessingMaxCount = 1
+
+darkWhisperRingChance = 0.18
+darkWhisperRingMinCount = 1
+darkWhisperRingMaxCount = 1
+
+voidNecklaceChance = 0.18
+voidNecklaceMinCount = 1
+voidNecklaceMaxCount = 1
+
+mistVeilRingChance = 0.18
+mistVeilRingMinCount = 1
+mistVeilRingMaxCount = 1
+
+echoEarringChance = 0.18
+echoEarringMinCount = 1
+echoEarringMaxCount = 1
+
+pastRingChance = 0.18
+pastRingMinCount = 1
+pastRingMaxCount = 1
+
+memoryNecklaceChance = 0.18
+memoryNecklaceMinCount = 1
+memoryNecklaceMaxCount = 1
+
+momentStoneChance = 0.15
+momentStoneMinCount = 1
+momentStoneMaxCount = 1
+
+heartVoicePendantChance = 0.15
+heartVoicePendantMinCount = 1
+heartVoicePendantMaxCount = 1
+
+memoryStardustChance = 0.15
+memoryStardustMinCount = 1
+memoryStardustMaxCount = 1
+
+timeHourglassChance = 0.15
+timeHourglassMinCount = 1
+timeHourglassMaxCount = 1
+
+tasselRingChance = 0.15
+tasselRingMinCount = 1
+tasselRingMaxCount = 1
+
+observeSelfEyeChance = 0.06
+observeSelfEyeMinCount = 1
+observeSelfEyeMaxCount = 1
+
+royalCrownChance = 0.06
+royalCrownMinCount = 1
+royalCrownMaxCount = 1
+
+pureHolyGrailChance = 0.06
+pureHolyGrailMinCount = 1
+pureHolyGrailMaxCount = 1
+
+elvenBootsChance = 0.06
+elvenBootsMinCount = 1
+elvenBootsMaxCount = 1
+
+dreamBalanceChance = 0.09
+dreamBalanceMinCount = 1
+dreamBalanceMaxCount = 1
+
+yearsAmberChance = 0.09
+yearsAmberMinCount = 1
+yearsAmberMaxCount = 1
+
+icarusWingsChance = 0.09
+icarusWingsMinCount = 1
+icarusWingsMaxCount = 1
+
+endlessDreamChance = 0.06
+endlessDreamMinCount = 1
+endlessDreamMaxCount = 1
+
+awakenDreamBraceletChance = 0.06
+awakenDreamBraceletMinCount = 1
+awakenDreamBraceletMaxCount = 1
+
+royalLensChance = 0.02
+royalLensMinCount = 1
+royalLensMaxCount = 1
+
+rareGoldBraceletChance = 0.02
+rareGoldBraceletMinCount = 1
+rareGoldBraceletMaxCount = 1
+
+NightmareBookChance = 0.1
+NightmareBookMinCount = 1
+NightmareBookMaxCount = 1
