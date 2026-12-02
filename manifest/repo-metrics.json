@@ -1,0 +1,47 @@
+{
+ "i18n_namespaces": 79,
+ "i18n_keys": 4718,
+ "i18n_lines": 4883,
+ "i18n_top": [
+  [
+   "thermal_shock",
+   1831
+  ],
+  [
+   "terramity",
+   737
+  ],
+  [
+   "sculks_of_arda",
+   472
+  ],
+  [
+   "nomorectd",
+   178
+  ],
+  [
+   "hyrule_terrors",
+   151
+  ]
+ ],
+ "datapack_files_patched": 279,
+ "datapack_ops": 1716,
+ "datapack_pinned_arrays": 47,
+ "datapack_new_files": 8,
+ "datapacks_shipped": [
+  "zhb_curios_slots",
+  "zhb_starting_backpack"
+ ],
+ "datapack_own_files": 46,
+ "config_files": 10,
+ "mods": {
+  "jars": 157,
+  "unique_mod_ids": 157,
+  "duplicate_id_groups": 0,
+  "fabric_only_ignored_by_forge": [],
+  "total_bytes": 901230360
+ },
+ "repo_files": 158,
+ "repo_bytes": 1038224,
+ "repo_text_files": 155
+}
