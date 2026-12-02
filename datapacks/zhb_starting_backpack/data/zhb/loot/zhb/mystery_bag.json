@@ -1,0 +1,1320 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 1.0,
+      "entries": [
+        {
+          "name": "minecraft:raw_iron",
+          "type": "minecraft:item",
+          "weight": 8
+        },
+        {
+          "name": "minecraft:raw_copper",
+          "type": "minecraft:item",
+          "weight": 8
+        },
+        {
+          "name": "minecraft:raw_gold",
+          "type": "minecraft:item",
+          "weight": 6
+        },
+        {
+          "name": "minecraft:coal",
+          "type": "minecraft:item",
+          "weight": 8
+        },
+        {
+          "name": "minecraft:redstone",
+          "type": "minecraft:item",
+          "weight": 6
+        },
+        {
+          "name": "minecraft:lapis_lazuli",
+          "type": "minecraft:item",
+          "weight": 6
+        },
+        {
+          "name": "minecraft:quartz",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "minecraft:glow_berries",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "minecraft:honey_bottle",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "minecraft:experience_bottle",
+          "type": "minecraft:item",
+          "weight": 6
+        },
+        {
+          "name": "minecraft:slime_ball",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "minecraft:gunpowder",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "minecraft:iron_ingot",
+          "type": "minecraft:item",
+          "weight": 6
+        },
+        {
+          "name": "minecraft:copper_ingot",
+          "type": "minecraft:item",
+          "weight": 6
+        },
+        {
+          "name": "minecraft:gold_ingot",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "minecraft:bone",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "minecraft:spider_eye",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "minecraft:ender_pearl",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "aether:ambrosium_shard",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "aether:swet_ball",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "aether:aechor_petal",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "aether:blue_berry",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "aether:enchanted_berry",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "cataclysm:ancient_metal_nugget",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "cataclysm:koboleton_bone",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "alexsmobs:banana",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "alexsmobs:bison_fur",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "alexsmobs:rocky_shellstone",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "alexsmobs:acacia_blossom",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "alexsmobs:banana_slug_slime",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "confluence:star",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "confluence:aglet",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "confluence:shackle",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "enigmaticlegacy:enigmatic_amulet",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "apotheosis:gem_dust",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "apotheosis:gem_fused_slate",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "composite_material:copper_nugget",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "pasterdream:dream_crystal",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "pasterdream:star_dust",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "dream_relics:memory_stardust",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "minecraft:bread",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "minecraft:cooked_beef",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "minecraft:cake",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "minecraft:name_tag",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "minecraft:saddle",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "minecraft:amethyst_shard",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "minecraft:calcite",
+          "type": "minecraft:item",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0.65,
+      "entries": [
+        {
+          "name": "minecraft:iron_block",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "minecraft:lapis_block",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "minecraft:quartz_block",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "minecraft:blaze_powder",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "minecraft:ghast_tear",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "minecraft:phantom_membrane",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "minecraft:prismarine_shard",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "minecraft:prismarine_crystals",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "minecraft:heart_of_the_sea",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "minecraft:nautilus_shell",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "aether:zanite_gemstone",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "aether:golden_amber",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "aether:iron_bubble",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "aether:bronze_dungeon_key",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "aether:healing_stone",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "cataclysm:ancient_metal_ingot",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "cataclysm:black_steel_nugget",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "cataclysm:coral_chunk",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "cataclysm:lionfish_spike",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "cataclysm:crystallized_coral_fragments",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "cataclysm:koboleton_bone",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "confluence:shiny_red_balloon",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "confluence:cloud_in_a_bottle",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "confluence:anklet_of_the_wind",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "confluence:band_of_regeneration",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "confluence:bezoar",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "confluence:obsidian_skull",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "confluence:shoe_spikes",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "confluence:vitamins",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "confluence:lava_charm",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "enigmaticlegacy:recall_potion",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "apotheosis:common_material",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "apotheosis:uncommon_material",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "alexsmobs:bear_dust",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "alexsmobs:tarantula_hawk_wing_fragment",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "alexsmobs:moose_antler",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "alexsmobs:cockroach_wing_fragment",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "pasterdream:dream_essence",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "pasterdream:crystal_shard",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "dream_relics:flawless_gem",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "bosses_of_mass_destruction:ancient_anima",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "bosses_of_mass_destruction:blazing_eye",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "composite_material:dungeon_steel_nugget",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "minecraft:enchanted_book",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "minecraft:firework_rocket",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "minecraft:ender_eye",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "minecraft:turtle_scute",
+          "type": "minecraft:item",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0.35,
+      "entries": [
+        {
+          "name": "minecraft:diamond",
+          "type": "minecraft:item",
+          "weight": 5
+        },
+        {
+          "name": "minecraft:diamond_block",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "minecraft:ancient_debris",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "minecraft:netherite_scrap",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "minecraft:totem_of_undying",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "minecraft:elytra",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "minecraft:enchanted_golden_apple",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "minecraft:dragon_breath",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "aether:silver_dungeon_key",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "aether:zanite_sword",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "aether:zanite_pickaxe",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "aether:valkyrie_lance",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "aether:phoenix_bow",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "aether:cloud_staff",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "aether:lightning_sword",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "aether:vampire_blade",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "aether:golden_feather",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "aether:regeneration_stone",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:black_steel_ingot",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "cataclysm:enderite_ingot",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "cataclysm:void_shard",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "cataclysm:essence_of_the_storm",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:monstrous_horn",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "cataclysm:ignitium_ingot",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:dying_ember",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:strange_key",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "cataclysm:coral_spear",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "cataclysm:coral_bardiche",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:hermes_boots",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "confluence:rocket_boots",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "confluence:sandstorm_in_a_bottle",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "confluence:blizzard_in_a_bottle",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "confluence:cloud_in_a_balloon",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:obsidian_horseshoe",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "confluence:panic_necklace",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "confluence:cross_necklace",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "confluence:star_cloak",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:feral_claws",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "confluence:power_glove",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "confluence:magma_stone",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:sun_stone",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:moon_stone",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "enigmaticlegacy:enigmatic_ring",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "apotheosis:rare_material",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "apotheosis:boss_summoner",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "apotheosis:infused_breath",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "apotheosis:scrap_tome",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "alexsmobs:ancient_dart",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "alexsmobs:frontier_cap",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "alexsmobs:roadrunner_boots",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "pasterdream:star_crystal",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "pasterdream:dream_core",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "dream_relics:echo_earring",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "dream_relics:past_ring",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "dream_relics:astral_necklace",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "bosses_of_mass_destruction:obsidian_heart",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "bosses_of_mass_destruction:crystal_fruit",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "bosses_of_mass_destruction:charged_ender_pearl",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "composite_material:dungeon_steel_ingot",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "minecraft:diamond_sword",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "minecraft:diamond_pickaxe",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "minecraft:diamond_chestplate",
+          "type": "minecraft:item",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0.15,
+      "entries": [
+        {
+          "name": "minecraft:netherite_ingot",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "minecraft:netherite_block",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "minecraft:dragon_egg",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "aether:gold_dungeon_key",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "aether:valkyrie_helmet",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "aether:valkyrie_chestplate",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "aether:valkyrie_leggings",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "aether:valkyrie_boots",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "aether:valkyrie_cape",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "aether:phoenix_helmet",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "aether:phoenix_chestplate",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "aether:gravitite_sword",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "aether:gravitite_pickaxe",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "aether:enchanted_gravitite",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "aether:life_shard",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "aether:hammer_of_kingbdogz",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:ignitium_helmet",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:ignitium_chestplate",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:ignitium_leggings",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:ignitium_boots",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:void_core",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:void_crystal",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:brontes",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "cataclysm:infernal_forge",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "cataclysm:void_forge",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "cataclysm:ceraunus",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "cataclysm:astrape",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "cataclysm:final_fractal",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "cataclysm:the_annihilator",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "cataclysm:the_immolator",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "cataclysm:the_incinerator",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "cataclysm:tidal_claws",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:gauntlet_of_bulwark",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:gauntlet_of_maelstrom",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:soul_render",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:cursed_bow",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:wrath_of_the_desert",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "cataclysm:cursium_ingot",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:terraspark_boots",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:celestial_stone",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:ankh_shield",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:avenger_emblem",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:destroyer_emblem",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:fire_gauntlet",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:mechanical_glove",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:berserkers_glove",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:frostspark_boots",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:lightning_boots",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:paladins_shield",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:frozen_shield",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:shield_of_cthulhu",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:brain_of_confusion",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "apotheosis:epic_material",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "apotheosis:signet_of_enhancement",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "apotheosis:mythic_material",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "apotheosis:inert_trident",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "pasterdream:dream_relic",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "pasterdream:star_heart",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "dream_relics:icarus_wings",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "dream_relics:endless_dream",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "dream_relics:royal_crown",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "dream_relics:soul_mirror",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "dream_relics:time_hourglass",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "bosses_of_mass_destruction:void_blossom",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "bosses_of_mass_destruction:earthdive_spear",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "composite_material:dungeon_catalyst",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "minecraft:netherite_sword",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "minecraft:netherite_pickaxe",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "minecraft:netherite_chestplate",
+          "type": "minecraft:item",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0.05,
+      "entries": [
+        {
+          "name": "aether:valkyrie_lance",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "aether:pig_slayer",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "aether:holy_sword",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "aether:flaming_sword",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "cataclysm:ignitium_elytra_chestplate",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:laser_gatling",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:emp",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:void_jaw",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:cursium_chestplate",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:cursium_helmet",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:cursium_leggings",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "cataclysm:cursium_boots",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:hand_of_creation",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:cell_phone",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "confluence:bundle_of_horseshoe_balloon",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:master_ninja_gear",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:gravity_globe",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:demon_heart",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:molten_quiver",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "confluence:stalkers_quiver",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "apotheosis:boss_spawner",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "dream_relics:awaken_dream_bracelet",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "dream_relics:pure_holy_grail",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "dream_relics:nightmare_book",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "dream_relics:void_necklace",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "dream_relics:dark_whisper_ring",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "bosses_of_mass_destruction:soul_star",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "composite_material:abyss_blade",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "composite_material:abyss_fang",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "minecraft:netherite_block",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "minecraft:enchanted_golden_apple",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "minecraft:dragon_head",
+          "type": "minecraft:item",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

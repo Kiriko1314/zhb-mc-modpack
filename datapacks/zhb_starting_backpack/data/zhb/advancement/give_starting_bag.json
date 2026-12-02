@@ -1,0 +1,17 @@
+{
+  "display": {
+    "icon": { "item": "minecraft:experience_bottle" },
+    "title": "每日奖励",
+    "description": "",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "parent": "minecraft:story/root",
+  "criteria": {
+    "tick": { "trigger": "minecraft:tick" }
+  },
+  "rewards": {
+    "function": "zhb:give_starting_bag"
+  }
+}
